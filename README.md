@@ -17,7 +17,7 @@ Starlinked is a movie and TV connection game. You get a starting title and a tar
 - **Daily puzzle.** One matchup for everyone each day, at a level drawn at random each day, with a par (the shortest known chain), streaks and a spoiler-free share text.
 - **Hints.** Shows which actor to pick next on the shortest path, and then which title to jump to. Hints are noted on your result.
 - **Full cast search.** Series list their regulars first, sorted by episode count, and search reaches the whole cast, guest stars included.
-- **Guess from the Cast**, a mini game: name the title from cast photos, out of four options.
+- **Guess from the Cast**, a mini game: name the title from cast photos, out of five options.
 - **Badges and stats**, all stored in your browser. No account needed.
 
 | Choosing a level | A daily puzzle in progress |

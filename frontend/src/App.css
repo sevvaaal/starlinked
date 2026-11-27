@@ -1209,6 +1209,11 @@
     gap: 18px;
     max-height: 540px;
   }
+  /* Guess from the Cast: the 5 options fill one row */
+  .card-grid--options {
+    grid-template-columns: repeat(5, 1fr);
+    max-height: none;
+  }
 }
 
 .pick-card {

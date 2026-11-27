@@ -74,7 +74,7 @@ export default function GuessTheCast() {
         <span className="page-eyebrow">Mini Game</span>
         <h1 className="page-title">Guess from the Cast</h1>
         <p className="page-lead">
-          Look at the cast photos and pick the right title out of 4 options. The fewer clues you
+          Look at the cast photos and pick the right title out of 5 options. The fewer clues you
           need, the better your score.
         </p>
       </header>
@@ -154,7 +154,7 @@ export default function GuessTheCast() {
                 ))}
               </div>
 
-              <div className="card-grid">
+              <div className="card-grid card-grid--options">
                 {round.options.map((option) => {
                   const key = mediaKey(option)
                   const isWrong = wrongIds.has(key)

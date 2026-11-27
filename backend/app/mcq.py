@@ -13,12 +13,12 @@ from . import lookups, media_pool
 from .config import Settings
 from .schemas import CastMember, MediaBrief
 
-OPTION_COUNT = 4
+OPTION_COUNT = 5
 DISTRACTOR_COUNT = OPTION_COUNT - 1
 
-# A round opens with 2 photos. With 4 options there can be at most 3 wrong
-# guesses, each revealing one more: 2 + 3 = 5 photos at most.
-CAST_REVEAL_COUNT = 5
+# A round opens with 2 photos. With 5 options there can be at most 4 wrong
+# guesses, each revealing one more: 2 + 4 = 6 photos at most.
+CAST_REVEAL_COUNT = 6
 
 # Retry limit for when a title's cast has too few photos.
 MAX_PICK_ATTEMPTS = 8

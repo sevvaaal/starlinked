@@ -15,7 +15,7 @@ const MINI_GAMES: MiniGame[] = [
   {
     to: '/mini-games/guess-from-cast',
     title: 'Guess from the Cast',
-    description: 'Look at the cast photos and pick the right title out of 4 options. Fewer clues means a higher score.',
+    description: 'Look at the cast photos and pick the right title out of 5 options. Fewer clues means a higher score.',
     icon: castIcon,
   },
 ]
