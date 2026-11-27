@@ -22,10 +22,23 @@ const SORT_OPTIONS: { value: SortMode; label: string }[] = [
   { value: 'oldest', label: 'Oldest' },
 ]
 
+// Weighted rating (the IMDb top-list formula): a title's average is pulled
+// towards a typical score until it has enough votes to stand on its own, so a
+// 10.0 from 3 votes doesn't outrank a 7.9 from 10,000.
+const PRIOR_SCORE = 6.5 // roughly TMDB's typical average
+const PRIOR_VOTES = 300 // votes needed for a title's own average to count half
+
+function weightedRating(credit: CreditItem): number {
+  const average = credit.vote_average ?? 0
+  const votes = credit.vote_count ?? 0
+  if (votes <= 0 || average <= 0) return -1
+  return (votes * average + PRIOR_VOTES * PRIOR_SCORE) / (votes + PRIOR_VOTES)
+}
+
 function sortCredits(list: CreditItem[], mode: SortMode): CreditItem[] {
   const sorted = [...list]
   if (mode === 'rating') {
-    sorted.sort((a, b) => (b.vote_average ?? -1) - (a.vote_average ?? -1))
+    sorted.sort((a, b) => weightedRating(b) - weightedRating(a))
   } else if (mode === 'newest') {
     sorted.sort((a, b) => (b.release_date ?? '').localeCompare(a.release_date ?? ''))
   } else {

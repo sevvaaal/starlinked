@@ -56,6 +56,8 @@ export interface CreditItem {
   poster_path: string | null
   release_date: string | null
   vote_average: number | null
+  /** Missing from responses cached before it was added */
+  vote_count?: number | null
   is_animation: boolean
 }
 

@@ -233,6 +233,7 @@ async def get_actor_credits(person_id: int) -> ActorCreditsResponse:
                 poster_path=item.get("poster_path"),
                 release_date=release_date,
                 vote_average=item.get("vote_average"),
+                vote_count=item.get("vote_count"),
                 is_animation=filters.is_animation(item.get("genre_ids")),
             )
         )
@@ -289,6 +290,7 @@ async def get_person_directed_credits(person_id: int) -> ActorCreditsResponse:
                 poster_path=item.get("poster_path"),
                 release_date=release_date,
                 vote_average=item.get("vote_average"),
+                vote_count=item.get("vote_count"),
                 is_animation=filters.is_animation(item.get("genre_ids")),
             )
         )

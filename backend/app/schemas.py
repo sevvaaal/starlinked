@@ -64,6 +64,7 @@ class CreditItem(BaseModel):
     poster_path: str | None = None
     release_date: str | None = None
     vote_average: float | None = None
+    vote_count: int | None = None
     is_animation: bool = False
 
 
