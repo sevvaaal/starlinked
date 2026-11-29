@@ -80,7 +80,7 @@
   padding: 22px 18px;
 }
 
-@media (min-width: 900px) {
+@media (width >= 900px) {
   .window-body {
     padding: 30px 28px;
   }
@@ -124,7 +124,7 @@
   padding: 30px 18px 90px;
 }
 
-@media (min-width: 900px) {
+@media (width >= 900px) {
   .stage {
     padding: 44px 32px 120px;
   }
@@ -138,7 +138,7 @@
   width: 100%;
 }
 
-@media (min-width: 900px) {
+@media (width >= 900px) {
   .page {
     gap: 46px;
   }
@@ -173,7 +173,7 @@
   background: var(--field);
 }
 
-@media (min-width: 900px) {
+@media (width >= 900px) {
   .topbar {
     padding: 14px 32px;
   }
@@ -328,8 +328,8 @@
   right: 5px;
 }
 
-/* Phones: the menu folds behind the ☰ button and unfolds as a dropdown */
-@media (max-width: 560px) {
+/* Narrow screens: the menu folds behind the ☰ button and unfolds as a dropdown */
+@media (width <= 720px) {
   .menu-toggle {
     display: grid;
   }
@@ -498,7 +498,7 @@
 .hero-star--5 { bottom: 4%; right: 14%; width: 20px; rotate: -10deg; }
 .hero-star--6 { bottom: 2%; left: 12%;  width: 18px; rotate: 6deg; }
 
-@media (max-width: 700px) {
+@media (width <= 700px) {
   .hero-star--3,
   .hero-star--4,
   .hero-star--5 {
@@ -571,7 +571,7 @@
   margin-inline: auto;
 }
 
-@media (min-width: 900px) {
+@media (width >= 900px) {
   .hero-sub {
     font-size: 18px;
   }
@@ -622,7 +622,7 @@
   box-shadow: var(--sh-lg);
 }
 
-@media (min-width: 900px) {
+@media (width >= 900px) {
   .matchup {
     gap: 40px;
     padding: 36px 40px;
@@ -720,7 +720,7 @@
   width: 82px;
 }
 
-@media (min-width: 900px) {
+@media (width >= 900px) {
   .media-card--lg {
     width: 184px;
   }
@@ -791,7 +791,7 @@
   font-weight: 700;
 }
 
-@media (min-width: 900px) {
+@media (width >= 900px) {
   .media-card--lg .media-card-title {
     font-size: 15px;
   }
@@ -899,7 +899,7 @@
   padding-bottom: 16px;
 }
 
-@media (min-width: 900px) {
+@media (width >= 900px) {
   .chain-actor {
     width: 88px;
   }
@@ -961,7 +961,7 @@
   padding: 22px 16px 20px;
 }
 
-@media (min-width: 900px) {
+@media (width >= 900px) {
   .picker-body {
     padding: 28px 28px 24px;
   }
@@ -1203,7 +1203,7 @@
   padding: 8px 10px 14px 4px;
 }
 
-@media (min-width: 900px) {
+@media (width >= 900px) {
   .card-grid {
     grid-template-columns: repeat(auto-fill, minmax(138px, 1fr));
     gap: 18px;
@@ -1742,7 +1742,7 @@
   overflow-x: auto;
 }
 
-@media (min-width: 900px) {
+@media (width >= 900px) {
   .demo-rail {
     justify-content: center;
     padding: 24px;
@@ -1803,7 +1803,7 @@
   width: 100%;
 }
 
-@media (min-width: 760px) {
+@media (width >= 760px) {
   .steps {
     grid-template-columns: repeat(3, 1fr);
   }
@@ -2045,7 +2045,7 @@
   gap: 8px;
 }
 
-@media (max-width: 520px) {
+@media (width <= 560px) {
   .topbar {
     padding: 10px 14px;
   }
@@ -2187,7 +2187,7 @@
   gap: 12px;
 }
 
-@media (min-width: 700px) {
+@media (width >= 700px) {
   .legend {
     grid-template-columns: repeat(3, 1fr);
   }
@@ -2252,7 +2252,7 @@
   gap: 14px;
 }
 
-@media (min-width: 700px) {
+@media (width >= 700px) {
   .tip-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -2294,7 +2294,7 @@
   width: 100%;
 }
 
-@media (min-width: 760px) {
+@media (width >= 760px) {
   .stat-grid {
     grid-template-columns: repeat(3, 1fr);
   }
@@ -2703,7 +2703,7 @@
   background: var(--field-deep);
 }
 
-@media (min-width: 900px) {
+@media (width >= 900px) {
   .footer {
     padding: 42px 32px 32px;
   }
@@ -2719,7 +2719,7 @@
   text-align: center;
 }
 
-@media (min-width: 760px) {
+@media (width >= 760px) {
   .footer-inner {
     flex-direction: row;
     justify-content: space-between;
@@ -3194,7 +3194,7 @@
    The hole/notch effect depends on content height, so it's turned off here;
    a plain dashed line feels "ticket" enough. Must come AFTER the base
    .ticket-* rules — otherwise source order at equal specificity overrides it. */
-@media (max-width: 620px) {
+@media (width <= 620px) {
   .ticket {
     flex-direction: column;
     max-width: 340px;
@@ -3406,7 +3406,7 @@
   max-width: 640px;
 }
 
-@media (max-width: 640px) {
+@media (width <= 640px) {
   .level-row {
     grid-template-columns: 1fr;
   }
@@ -3544,7 +3544,7 @@
   margin: auto;
 }
 
-@media (max-width: 560px) {
+@media (width <= 560px) {
   /* Start and target share the row: let the cards shrink instead of overflowing */
   .matchup {
     gap: 8px;
@@ -3603,5 +3603,165 @@
 
   .ticket-stub {
     padding: 14px 16px 18px;
+  }
+}
+
+/* ==========================================================================
+   Game board layout — the puzzle's state and the move
+   Phones get their own compact arrangement (not a shrunken desktop); wide
+   screens put the two side by side. Breakpoints use range syntax: zoomed
+   browsers can report fractional widths (1199.5px) that would fall between a
+   max-width / min-width pair and match neither.
+   ========================================================================== */
+
+.play-layout,
+.play-state,
+.play-move,
+.play-chain {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 34px;
+  width: 100%;
+  min-width: 0;
+}
+
+@media (width >= 900px) {
+  .play-layout,
+  .play-state,
+  .play-move {
+    gap: 46px;
+  }
+}
+
+/* Wide screens: state on the left, the move on the right (kept in view) */
+@media (width >= 1200px) {
+  .stage:has(.play-layout--split) {
+    max-width: 1360px;
+  }
+
+  .play-layout--split {
+    display: grid;
+    grid-template-columns: minmax(360px, 5fr) minmax(0, 8fr);
+    align-items: start;
+    gap: 32px;
+  }
+
+  .play-layout--split .play-state {
+    gap: 28px;
+  }
+
+  /* Left column: matchup on top, the chain under it; the picker spans both rows */
+  .play-layout--split .play-state,
+  .play-layout--split .play-chain {
+    grid-column: 1;
+  }
+
+  .play-layout--split .play-move {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+
+  .play-layout--split {
+    grid-template-rows: auto 1fr;
+  }
+
+  .play-layout--split .play-move {
+    position: sticky;
+    top: 86px; /* below the sticky top bar */
+  }
+
+  /* The picker's list fills the rest of the screen instead of a fixed height */
+  .play-layout--split .play-move .card-grid {
+    max-height: max(320px, calc(100svh - 330px));
+  }
+
+  /* A narrow column: the chain scrolls sideways inside it */
+  .play-layout--split .chain {
+    min-width: 0;
+  }
+}
+
+/* Phones: wider and shorter — every option on the first screen */
+@media (width <= 560px) {
+  .stage {
+    padding: 18px 10px 70px;
+  }
+
+  .page {
+    gap: 22px;
+  }
+
+  .play-layout,
+  .play-state,
+  .play-move {
+    gap: 16px;
+  }
+
+  .hud {
+    padding: 8px 12px;
+  }
+
+  .picker-body {
+    gap: 12px;
+    padding: 14px 10px 12px;
+  }
+
+  /* Three equal columns instead of uneven auto-fill rows; shorter list */
+  .card-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    max-height: min(44svh, 360px);
+    padding: 4px 4px 8px 2px;
+  }
+
+  .pick-card {
+    gap: 4px;
+    padding: 6px 5px 7px;
+  }
+
+  /* Posters at ~80% so a row is shorter */
+  .pick-card-poster {
+    width: 80%;
+  }
+
+  /* One line each: long names end with … instead of growing the row */
+  .pick-card-title,
+  .pick-card-subtitle {
+    width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .pick-card-title {
+    font-size: 11px;
+  }
+
+  /* Smaller badges so type and rating both fit on the narrower poster */
+  .pick-card .type-badge,
+  .pick-card .rating-badge {
+    top: 4px;
+    font-size: 8px;
+    padding: 2px 5px;
+  }
+
+  .pick-card .type-badge {
+    left: 4px;
+  }
+
+  .pick-card .rating-badge {
+    right: 4px;
+  }
+
+  /* Guess from the Cast: smaller clue photos */
+  .reveal-photo {
+    width: 52px;
+    height: 52px;
+  }
+
+  .matchup > .media-card,
+  .matchup > .media-card-trigger {
+    max-width: 108px;
   }
 }

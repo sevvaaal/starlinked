@@ -134,47 +134,52 @@ export default function Daily() {
         )}
       </header>
 
-      {showBoard && daily && status !== 'won' && (
-        <div className="hud">
-          <div className="hud-stats" aria-label="Game stats">
-            <div className="stat">
-              <span className="stat-value">{moves}</span>
-              <span className="stat-label">moves</span>
-            </div>
-            <span className="stat-sep" aria-hidden="true" />
-            <div className="stat">
-              <span className="stat-value stat-value--mono">{formatDuration(elapsed)}</span>
-              <span className="stat-label">time</span>
-            </div>
-            <span className="stat-sep" aria-hidden="true" />
-            <div className="stat">
-              <span className="stat-value">{daily.par}</span>
-              <span className="stat-label">par</span>
-            </div>
-          </div>
-
-          <div className="hud-actions">
-            <button className="btn-ghost" onClick={giveUp} title="End today's puzzle and see the solution">
-              Give up
-            </button>
-          </div>
-        </div>
-      )}
-
       {showBoard && (
-        <>
-          {/* No "new game" in the daily: one matchup per day. */}
-          {daily && (
-            <GameHeader
-              game={daily}
-              status={status}
-              moves={moves}
-              onNewGame={startDailyGame}
-              showNewGame={false}
-            />
-          )}
-          <GameBoard onRetry={startDailyGame} loadingLabel="Preparing today's matchup…" />
-        </>
+        <GameBoard
+          onRetry={startDailyGame}
+          loadingLabel="Preparing today's matchup…"
+          top={
+            <>
+              {daily && status !== 'won' && (
+                <div className="hud">
+                  <div className="hud-stats" aria-label="Game stats">
+                    <div className="stat">
+                      <span className="stat-value">{moves}</span>
+                      <span className="stat-label">moves</span>
+                    </div>
+                    <span className="stat-sep" aria-hidden="true" />
+                    <div className="stat">
+                      <span className="stat-value stat-value--mono">{formatDuration(elapsed)}</span>
+                      <span className="stat-label">time</span>
+                    </div>
+                    <span className="stat-sep" aria-hidden="true" />
+                    <div className="stat">
+                      <span className="stat-value">{daily.par}</span>
+                      <span className="stat-label">par</span>
+                    </div>
+                  </div>
+
+                  <div className="hud-actions">
+                    <button className="btn-ghost" onClick={giveUp} title="End today's puzzle and see the solution">
+                      Give up
+                    </button>
+                  </div>
+                </div>
+              )}
+
+              {/* No "new game" in the daily: one matchup per day. */}
+              {daily && (
+                <GameHeader
+                  game={daily}
+                  status={status}
+                  moves={moves}
+                  onNewGame={startDailyGame}
+                  showNewGame={false}
+                />
+              )}
+            </>
+          }
+        />
       )}
 
       {gaveUp && (

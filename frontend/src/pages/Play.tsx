@@ -162,38 +162,43 @@ export default function Play() {
 
   return (
     <div className="page page--play">
-      {showGame && game && !isFinished && (
-        <div className="hud">
-          <div className="hud-stats" aria-label="Game stats">
-            <div className="stat">
-              <span className="stat-value">{moves}</span>
-              <span className="stat-label">moves</span>
-            </div>
-            <span className="stat-sep" aria-hidden="true" />
-            <div className="stat">
-              <span className={`stat-value stat-value--mono${timeCritical ? ' stat-value--critical' : ''}`}>
-                {formatDuration(timeLeft ?? elapsed)}
-              </span>
-              <span className="stat-label">{timeLeft !== null ? 'left' : 'time'}</span>
-            </div>
-          </div>
+      <GameBoard
+        onRetry={() => startNewGame()}
+        top={
+          <>
+            {showGame && game && !isFinished && (
+              <div className="hud">
+                <div className="hud-stats" aria-label="Game stats">
+                  <div className="stat">
+                    <span className="stat-value">{moves}</span>
+                    <span className="stat-label">moves</span>
+                  </div>
+                  <span className="stat-sep" aria-hidden="true" />
+                  <div className="stat">
+                    <span className={`stat-value stat-value--mono${timeCritical ? ' stat-value--critical' : ''}`}>
+                      {formatDuration(timeLeft ?? elapsed)}
+                    </span>
+                    <span className="stat-label">{timeLeft !== null ? 'left' : 'time'}</span>
+                  </div>
+                </div>
 
-          <div className="hud-actions">
-            <button className="btn-ghost" onClick={giveUp} title="End the game and see the solution">
-              Give up
-            </button>
-          </div>
-        </div>
-      )}
+                <div className="hud-actions">
+                  <button className="btn-ghost" onClick={giveUp} title="End the game and see the solution">
+                    Give up
+                  </button>
+                </div>
+              </div>
+            )}
 
-      <GameHeader
-        game={showGame ? game : null}
-        status={status}
-        moves={moves}
-        onNewGame={() => startNewGame()}
+            <GameHeader
+              game={showGame ? game : null}
+              status={status}
+              moves={moves}
+              onNewGame={() => startNewGame()}
+            />
+          </>
+        }
       />
-
-      <GameBoard onRetry={() => startNewGame()} />
 
       {showGame && status === 'won' && game && (
         <WinBanner
